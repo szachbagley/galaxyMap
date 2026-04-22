@@ -8,7 +8,11 @@
   const COLS: GridColumn[] = ['C','D','E','F','G','H','I','J','K','L','M','N','O','P','Q','R','S','T','U','V'];
   const ROWS: GridRow[] = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21];
 
-  export function Grid() {
+  interface GridProps {
+    highlightedCells: Set<string>;
+  }
+
+  export function Grid({ highlightedCells }: GridProps) {
     const { state, dispatch } = useAppContext();
     const [hoveredCol, setHoveredCol] = useState<GridColumn | null>(null);
     const [hoveredRow, setHoveredRow] = useState<GridRow | null>(null);
@@ -78,12 +82,14 @@
               const isSelected =
                 state.selectedCoordinate?.col === col &&
                 state.selectedCoordinate?.row === row;
+              const isHighlighted = highlightedCells.has(key);
 
               return (
                 <GridCell
                   key={key}
                   count={entry?.count ?? 0}
                   isSelected={isSelected}
+                  isHighlighted={isHighlighted}
                   onClick={() =>
                     dispatch({ type: 'SELECT_COORDINATE', payload: { col, row } })
                   }
