@@ -1,0 +1,827 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <title>Search and selected square | Galaxy Map design mockup</title>
+  <link rel="stylesheet" href="../galaxy-map.css">
+</head>
+<body>
+  <div id="root">
+    <div class="layout">
+      <aside class="panel panel--search">
+        <div class="panel__header panel__header--search"><input class="panel__search-input" placeholder="SEARCH SYSTEMS…" aria-label="Search systems by name" type="search" value="Ahch-To" readonly="" inert=""><span class="panel__count">1 MATCH</span></div>
+        <div class="panel__list">
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Ahch-To</div><div class="panel__row-meta">F-13 · Unknown Regions</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+        </div>
+      </aside>
+      <div class="layout__grid">
+        <div class="grid-wrapper">
+          <div class="grid-bg"></div>
+          <div class="grid-container">
+            <div class="axis-corner"></div>
+            <div class="axis-label col-label">C</div>
+            <div class="axis-label col-label">D</div>
+            <div class="axis-label col-label">E</div>
+            <div class="axis-label col-label">F</div>
+            <div class="axis-label col-label">G</div>
+            <div class="axis-label col-label">H</div>
+            <div class="axis-label col-label">I</div>
+            <div class="axis-label col-label">J</div>
+            <div class="axis-label col-label">K</div>
+            <div class="axis-label col-label axis-selected">L</div>
+            <div class="axis-label col-label">M</div>
+            <div class="axis-label col-label">N</div>
+            <div class="axis-label col-label">O</div>
+            <div class="axis-label col-label">P</div>
+            <div class="axis-label col-label">Q</div>
+            <div class="axis-label col-label">R</div>
+            <div class="axis-label col-label">S</div>
+            <div class="axis-label col-label">T</div>
+            <div class="axis-label col-label">U</div>
+            <div class="axis-label col-label">V</div>
+            <div class="axis-label row-label">01</div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="axis-label row-label">02</div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="axis-label row-label">03</div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="axis-label row-label">04</div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="axis-label row-label">05</div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="axis-label row-label">06</div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="axis-label row-label">07</div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="axis-label row-label">08</div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="axis-label row-label axis-selected">09</div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell cell--selected"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div><span class="cell__tick cell__tick--tl"></span><span class="cell__tick cell__tick--tr"></span><span class="cell__tick cell__tick--bl"></span><span class="cell__tick cell__tick--br"></span></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="axis-label row-label">10</div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="axis-label row-label">11</div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="axis-label row-label">12</div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="axis-label row-label">13</div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="cell cell--highlighted"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="axis-label row-label">14</div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="axis-label row-label">15</div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="axis-label row-label">16</div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="axis-label row-label">17</div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="axis-label row-label">18</div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="axis-label row-label">19</div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="axis-label row-label">20</div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="axis-label row-label">21</div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--3"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--4"><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span><span class="cell__dot"></span></div></div>
+            <div class="cell"><div class="cell__dots cell__dots--1"><span class="cell__dot"></span></div></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+          </div>
+        </div>
+      </div>
+      <aside class="panel">
+        <div class="panel__header"><span class="panel__grid-ref">GRID SQUARE L-09</span><span class="panel__count">82 SYSTEMS</span></div>
+        <div class="panel__list">
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Adamastor</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Albecus</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Alsakan</div><div class="panel__row-meta">Alsaka · Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Asheris</div><div class="panel__row-meta">Tagge Space · Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Axtria</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Basilisk</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Bessimir</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Bormea</div><div class="panel__row-meta">Bormea · Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Brentaal</div><div class="panel__row-meta">Bormea · Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Calabar</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Carpagia</div><div class="panel__row-meta">Colonies</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Challon</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Chandrila</div><div class="panel__row-meta">Bormea · Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Coronar</div><div class="panel__row-meta">Colonies</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Corulag</div><div class="panel__row-meta">Bormea · Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Coruscant</div><div class="panel__row-meta">Corusca (Coruscant) · Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Coto-Xana</div><div class="panel__row-meta">Colonies</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Dankayo</div><div class="panel__row-meta">Colonies</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Darsie</div><div class="panel__row-meta">Colonies</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Delle</div><div class="panel__row-meta">Colonies</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Dervdis</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Dexus</div><div class="panel__row-meta">Colonies</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Dorax</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Emurria</div><div class="panel__row-meta">Colonies</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Erigorm</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Esseles</div><div class="panel__row-meta">Darpa · Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Filby</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Galitan</div><div class="panel__row-meta">Bormea · Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Ganthel</div><div class="panel__row-meta">Bormea · Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Grizmallt</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Harloff Minor</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Itapi Prime</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Jatir</div><div class="panel__row-meta">Colonies</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Kebro</div><div class="panel__row-meta">Bormea · Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Keltria</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Kes</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Kidiet Olgo</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Kiribi</div><div class="panel__row-meta">Colonies</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Lovetus</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Luzalite</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Markon</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Melinz</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Miele Nova</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Mirshaf</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Myrenia</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Nadiri</div><div class="panel__row-meta">Bormea · Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Nara</div><div class="panel__row-meta">Colonies</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Neuvia</div><div class="panel__row-meta">Colonies</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Nopces</div><div class="panel__row-meta">Bormea · Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Opatajji</div><div class="panel__row-meta">Alsaka · Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Perilix</div><div class="panel__row-meta">Colonies</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Perlemia</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Plavin</div><div class="panel__row-meta">Colonies</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Prakith Minor</div><div class="panel__row-meta">Colonies</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Quenk</div><div class="panel__row-meta">Corusca · Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Quian</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Ralltiir</div><div class="panel__row-meta">Darpa · Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Rekkana</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Rhinnal</div><div class="panel__row-meta">Darpa · Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Rine-cathe</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Ringali Nebula</div><div class="panel__row-meta">Bormea · Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Rubogea</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Salgarus</div><div class="panel__row-meta">Colonies</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Shawken</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Sittana</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Skako</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Tarlandia</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Tentator</div><div class="panel__row-meta">Colonies</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Tepasi</div><div class="panel__row-meta">Tagge Space · Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">TerraAsta</div><div class="panel__row-meta">Colonies</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Thokos</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Thorgeld</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Tolan</div><div class="panel__row-meta">Colonies</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Tristall</div><div class="panel__row-meta">Colonies</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Utrost</div><div class="panel__row-meta">Corusca (Coruscant) · Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Uviuy Exen</div><div class="panel__row-meta">Shwuy · Colonies</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Vardos</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Velusia</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Vento</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Wakeelmui</div><div class="panel__row-meta">Colonies</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Witch Nebula</div><div class="panel__row-meta">Colonies</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+          <div class="panel__row">
+            <div class="panel__row-info"><div class="panel__row-name">Yerphonia</div><div class="panel__row-meta">Core Worlds</div></div>
+            <span class="panel__badge panel__badge--canon">CANON</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</body>
+</html>

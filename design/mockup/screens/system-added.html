@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <title>System detail · Lantern Relay | Galaxy Map design mockup</title>
+  <link rel="stylesheet" href="../galaxy-map.css">
+</head>
+<body>
+  <div id="root">
+    <div class="detail">
+      <a class="detail__back">&lt; GALAXY MAP</a>
+      <div class="detail__header">
+        <div class="detail__header-left">
+          <h1 class="detail__name">Lantern Relay</h1>
+          <div class="detail__grid-ref">F-13 · Unknown Regions</div>
+        </div>
+        <span class="detail__badge detail__badge--added">ADDED</span>
+      </div>
+      <div class="detail__fields">
+        <div class="detail__field"><span class="detail__label">SECTOR</span><span class="detail__value">Survey Range</span></div>
+        <div class="detail__field"><span class="detail__label">REGION</span><span class="detail__value">Unknown Regions</span></div>
+        <div class="detail__field"><span class="detail__label">GRID COL</span><span class="detail__value">F</span></div>
+        <div class="detail__field"><span class="detail__label">GRID ROW</span><span class="detail__value">13</span></div>
+        <div class="detail__field detail__field--description"><span class="detail__label">DESCRIPTION</span><span class="detail__value detail__value--description">A small relay station used by local survey crews.</span></div>
+      </div>
+      <div class="detail__controls">
+        <button class="detail__btn detail__btn--edit" inert="">EDIT SYSTEM</button>
+        <button class="detail__btn detail__btn--delete" inert="">DELETE SYSTEM</button>
+      </div>
+      <div class="detail__nearby">
+        <div class="detail__nearby-title">NEARBY GRID SQUARES</div>
+        <div class="nearby">
+          <div class="nearby__row">
+            <div class="nearby__cell"><span class="nearby__coord">E-12</span><span class="nearby__count">0</span></div>
+            <div class="nearby__cell"><span class="nearby__coord">F-12</span><span class="nearby__count">0</span></div>
+            <div class="nearby__cell"><span class="nearby__coord">G-12</span><span class="nearby__count">0</span></div>
+          </div>
+          <div class="nearby__row">
+            <div class="nearby__cell"><span class="nearby__coord">E-13</span><span class="nearby__count">0</span></div>
+            <div class="nearby__cell nearby__cell--center"><span class="nearby__coord">F-13</span><span class="nearby__count nearby__count--center">2</span></div>
+            <div class="nearby__cell"><span class="nearby__coord">G-13</span><span class="nearby__count">3</span></div>
+          </div>
+          <div class="nearby__row">
+            <div class="nearby__cell"><span class="nearby__coord">E-14</span><span class="nearby__count">0</span></div>
+            <div class="nearby__cell"><span class="nearby__coord">F-14</span><span class="nearby__count">0</span></div>
+            <div class="nearby__cell"><span class="nearby__coord">G-14</span><span class="nearby__count">7</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
